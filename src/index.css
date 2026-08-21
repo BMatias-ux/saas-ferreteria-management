@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+
+  /* Ferretería industrial palette: dark grays + hardware orange */
+  --color-ferro-50: #f7f7f8;
+  --color-ferro-100: #eeeef0;
+  --color-ferro-200: #d5d6db;
+  --color-ferro-300: #adb0ba;
+  --color-ferro-400: #7f8492;
+  --color-ferro-500: #5c6170;
+  --color-ferro-600: #454955;
+  --color-ferro-700: #33363f;
+  --color-ferro-800: #202228;
+  --color-ferro-900: #16171b;
+  --color-ferro-950: #0c0d0f;
+
+  --color-orange-50: #fff5ec;
+  --color-orange-100: #ffe6cc;
+  --color-orange-200: #ffc899;
+  --color-orange-300: #ffa25c;
+  --color-orange-400: #ff8a2e;
+  --color-orange-500: #f9720d;
+  --color-orange-600: #e05a00;
+  --color-orange-700: #b84702;
+  --color-orange-800: #933a08;
+  --color-orange-900: #78310c;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  @apply bg-ferro-50 text-ferro-900 dark:bg-ferro-950 dark:text-ferro-100;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-ferro-300 dark:bg-ferro-700 rounded-full;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
